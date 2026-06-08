@@ -42,4 +42,4 @@ AI 분석, 실시간 채팅을 제공하는 명함 서비스 입니다.
 
 ## 📬 Contact
 
-[![Gmail](https://img.shields.io/badge/ristol@naver.com-03C75A?logo=naver&logoColor=white)](mailto:ristol@naver.com)
+[![Gmail](https://img.shields.io/badge/donggeonkim.dev@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:donggeonkim.devl@gmail.com)
