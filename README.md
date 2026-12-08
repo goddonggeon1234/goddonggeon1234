@@ -11,10 +11,8 @@
 <div style="display:flex;gap:10px;flex-wrap:wrap;">
   <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white">
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white">
-  <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?logo=springsecurity&logoColor=white">
   <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white">
   <img src="https://img.shields.io/badge/Redis-FF4438?logo=redis&logoColor=white">
-  <img src="https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white">
   <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white">
   <img src="https://img.shields.io/badge/AWS%20S3-FF9900?logo=amazons3&logoColor=white">
 </div>
